@@ -1,0 +1,78 @@
+.player {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #181818 60%, #232526 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0 0 0;
+    position: relative;
+}
+
+.back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(30,30,30,0.8);
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    padding: 8px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    position: absolute;
+    top: 32px;
+    left: 32px;
+    transition: background 0.2s;
+    z-index: 2;
+}
+.back-btn img {
+    width: 24px;
+    height: 24px;
+}
+.back-btn:hover {
+    background: #e50914;
+}
+
+.video-container {
+    width: 80vw;
+    max-width: 900px;
+    aspect-ratio: 16/9;
+    background: #000;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 32px;
+    overflow: hidden;
+    position: relative;
+}
+.loading {
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+.player-info {
+    background: rgba(30,30,30,0.8);
+    border-radius: 12px;
+    padding: 20px 32px;
+    color: #fff;
+    font-size: 1.1rem;
+    display: flex;
+    gap: 32px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    margin-bottom: 32px;
+}
+.player-info > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.info-label {
+    font-weight: bold;
+    color: #e50914;
+    margin-bottom: 2px;
+}
